@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-inherit="point_of_sale.Navbar" t-inherit-mode="extension">
+        <xpath expr="//img[hasclass('pos-logo')]" position="attributes">
+            <attribute name="src">/tringledo_theme/static/src/img/logo.jpg</attribute>
+            <attribute name="style">height: 35px; width: auto; object-fit: contain;</attribute>
+        </xpath>
+    </t>
+</templates>
